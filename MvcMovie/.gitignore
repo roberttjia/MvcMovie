@@ -1,0 +1,36 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+*.vscode/
+
+# Database files
+App_Data/*.mdf
+App_Data/*.ldf
+*.db
+*.sqlite
+
+# NuGet
+packages/
+*.nupkg
+
+# Build artifacts
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+.DS_Store
